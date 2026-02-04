@@ -7,7 +7,7 @@ from custompython import add2numbers
 from flask import Flask, render_template, request, render_template_string
 from table_generator import generate_table
 
-app = Flask(__name__)
+app = Flask(__name__) 
 
 # Home route
 @app.route("/")
